@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Output (user-generated, not part of the project)
+*/
+
+# Claude Code
+.claude/
